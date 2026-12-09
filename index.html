@@ -3,326 +3,276 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#10263f">
-<meta name="description" content="SRJ Group Real Estate - Industrial, agricultural, commercial and residential properties across DNH, Silvassa and Naroli.">
-<title>SRJ Group Real Estate | Premium Property Solutions</title>
+<meta name="theme-color" content="#101c30">
+<title>SRJ Group Real Estate | DNH, Silvassa & Naroli</title>
+<meta name="description" content="Explore industrial, agricultural, commercial and residential properties across DNH, Silvassa and Naroli with SRJ Group Real Estate.">
 
 <style>
 :root {
-  --navy:#10263f;
-  --navy2:#193c5b;
-  --gold:#c8a96a;
-  --cream:#f7f5f0;
-  --white:#ffffff;
-  --ink:#263443;
-  --muted:#718091;
+  --navy: #101c30;
+  --navy2: #192b45;
+  --gold: #c9a45c;
+  --light: #f5f4f0;
+  --white: #ffffff;
+  --muted: #aab5c3;
 }
-* {box-sizing:border-box}
-html {scroll-behavior:smooth;scroll-padding-top:90px}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
-  margin:0;
-  font-family:Arial,Helvetica,sans-serif;
-  color:var(--ink);
-  line-height:1.6;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--light);
+  color: #172337;
 }
-a {text-decoration:none;color:inherit}
-.container {width:min(1160px,92%);margin:auto}
-
 header {
-  position:sticky;
-  top:0;
-  z-index:100;
-  background:var(--navy);
-  color:white;
-  box-shadow:0 3px 15px #0002;
-}
-.nav {
-  min-height:76px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
+  background: var(--navy);
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 2px solid var(--gold);
 }
 .brand {
-  display:flex;
-  align-items:center;
-  gap:12px;
-  font-weight:800;
-  letter-spacing:2px;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 1px;
 }
-.brand-mark {
-  width:44px;
-  height:44px;
-  border:1px solid var(--gold);
-  color:var(--gold);
-  display:grid;
-  place-items:center;
-  font-family:Georgia,serif;
-  font-size:19px;
+.brand span { color: var(--gold); }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 13px;
 }
-.brand small {
-  display:block;
-  font-size:10px;
-  letter-spacing:3px;
-  color:#d4dce4;
-}
-nav {display:flex;align-items:center;gap:20px}
-nav a {font-size:13px;color:#edf1f5}
-nav a:hover {color:var(--gold)}
-.menu {
-  display:none;
-  padding:9px 13px;
-  background:none;
-  border:1px solid #8292a2;
-  color:white;
-  border-radius:3px;
-  cursor:pointer;
-}
-.btn {
-  display:inline-block;
-  padding:13px 20px;
-  background:var(--gold);
-  color:var(--navy);
-  font-weight:bold;
-  font-size:13px;
-  border-radius:3px;
-  border:0;
-  cursor:pointer;
-}
-.btn-outline {
-  display:inline-block;
-  padding:12px 19px;
-  border:1px solid white;
-  color:white;
-  font-size:13px;
-  font-weight:bold;
-  border-radius:3px;
-}
+nav a:hover { color: var(--gold); }
 
 .hero {
-  min-height:570px;
-  display:flex;
-  align-items:center;
-  color:white;
-  background:
-  linear-gradient(100deg,#091b2ef2,#10263f99),
-  url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85') center/cover;
+  background: linear-gradient(120deg, #101c30, #263c59);
+  color: white;
+  text-align: center;
+  padding: 85px 20px 80px;
 }
-.hero-content {max-width:760px;padding:85px 0}
-.eyebrow {
-  color:var(--gold);
-  font-size:12px;
-  font-weight:bold;
-  letter-spacing:3px;
-  text-transform:uppercase;
+.hero .eyebrow {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
 }
 .hero h1 {
-  font:normal clamp(42px,6vw,72px)/1.1 Georgia,serif;
-  margin:20px 0;
+  font-size: clamp(32px, 6vw, 54px);
+  margin: 20px auto 15px;
+  max-width: 850px;
+  line-height: 1.15;
 }
+.hero h1 span { color: var(--gold); }
 .hero p {
-  color:#e0e7ed;
-  font-size:17px;
-  max-width:620px;
-  margin-bottom:30px;
+  color: #d4dce6;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: 0 auto 28px;
 }
-.actions {display:flex;gap:13px;flex-wrap:wrap}
+.gold-button {
+  display: inline-block;
+  padding: 14px 25px;
+  background: var(--gold);
+  color: #101c30;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  font-size: 14px;
+}
+.gold-button:hover { background: #dfbd7c; }
 
-section {padding:78px 0}
-.section-head {max-width:720px;margin-bottom:35px}
-.section-head h2 {
-  font:normal clamp(30px,4vw,43px)/1.2 Georgia,serif;
-  color:var(--navy);
-  margin:12px 0;
+.section {
+  padding: 65px 6%;
+  max-width: 1200px;
+  margin: auto;
 }
-.section-head p {color:var(--muted);margin:0}
+.section-heading { text-align: center; margin-bottom: 35px; }
+.section-heading small {
+  color: #a17b37;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.section-heading h2 {
+  font-size: 30px;
+  color: var(--navy);
+  margin: 12px 0;
+}
+.section-heading p { color: #687386; }
 
-.about-grid {
-  display:grid;
-  grid-template-columns:1.1fr .9fr;
-  gap:45px;
-  align-items:center;
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
 }
-.about-box {
-  padding:38px;
-  background:var(--cream);
-  border-left:4px solid var(--gold);
+.category-card {
+  border: 1px solid #e3dfd5;
+  background: white;
+  padding: 27px 17px;
+  min-height: 180px;
+  text-align: left;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: .2s ease;
+  color: var(--navy);
 }
-.about-box h3 {
-  font:normal 28px Georgia,serif;
-  color:var(--navy);
-  margin-top:0;
+.category-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+  box-shadow: 0 12px 28px #15243b18;
 }
-
-.portfolio {background:var(--cream)}
-.cards {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:18px;
+.category-icon {
+  display: block;
+  font-size: 27px;
+  margin-bottom: 20px;
 }
-.card {
-  background:white;
-  border:1px solid #e4e7eb;
-  overflow:hidden;
-  transition:.2s;
+.category-card h3 { margin: 0 0 10px; font-size: 18px; }
+.category-card p {
+  color: #788293;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
 }
-.card:hover {
-  transform:translateY(-4px);
-  box-shadow:0 12px 28px #10263f18;
-}
-.card-image {
-  height:175px;
-  background-size:cover;
-  background-position:center;
-}
-.card-body {padding:20px}
-.card-body h3 {
-  color:var(--navy);
-  font:normal 22px Georgia,serif;
-  margin:0 0 8px;
-}
-.card-body p {
-  color:var(--muted);
-  font-size:13px;
-  min-height:60px;
-}
-.card-body a {
-  color:#8b6d32;
-  font-weight:bold;
-  font-size:12px;
-}
-
-.industrial-img {
-  background-image:url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80');
-}
-.agriculture-img {
-  background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80');
-}
-.commercial-img {
-  background-image:url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80');
-}
-.residential-img {
-  background-image:url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80');
+.view-link {
+  display: block;
+  color: #a17b37;
+  font-weight: bold;
+  font-size: 12px;
+  margin-top: 18px;
+  letter-spacing: .5px;
 }
 
-/* PROPERTY CATEGORY SECTIONS */
-.category-section {background:white;border-bottom:1px solid #e9edf0}
-.category-section:nth-of-type(even) {background:#faf9f6}
-.category-title {
-  font:normal 34px Georgia,serif;
-  color:var(--navy);
-  margin:10px 0;
+.about {
+  background: white;
+  border-top: 1px solid #e9e5dc;
+  border-bottom: 1px solid #e9e5dc;
 }
-.empty-listing {
-  background:var(--cream);
-  border:1px solid #e5e1d8;
-  padding:30px;
-  text-align:center;
+.about-content {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
 }
-.empty-listing p {color:var(--muted);margin:5px 0 18px}
+.about h2 { color: var(--navy); font-size: 29px; }
+.about p { color: #657184; line-height: 1.9; }
 
-.why-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
+.contact {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
 }
-.why {
-  padding:25px;
-  border-top:2px solid var(--gold);
-  background:var(--cream);
-}
-.why strong {
-  color:var(--gold);
-  font:normal 26px Georgia,serif;
-}
-.why h3 {color:var(--navy);font:normal 22px Georgia,serif}
-
-.areas {background:var(--navy);color:white}
-.areas h2 {color:white}
-.areas p {color:#c8d2dc}
-.area-list {display:flex;gap:12px;flex-wrap:wrap}
-.area-list span {
-  border:1px solid #ffffff55;
-  padding:11px 17px;
-  font-size:14px;
-}
-
-.contact {background:var(--cream)}
-.contact-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:35px;
-}
-.contact-card {
-  background:var(--navy);
-  color:white;
-  padding:35px;
-}
-.contact-card h3 {font:normal 28px Georgia,serif}
-.contact-card p {color:#d2dce5}
-.contact-line {
-  border-top:1px solid #ffffff30;
-  padding:13px 0;
-}
-.contact-line strong {
-  display:block;
-  color:var(--gold);
-  font-size:11px;
-  letter-spacing:2px;
-}
-form {display:grid;gap:13px}
-input,select,textarea {
-  width:100%;
-  padding:14px;
-  border:1px solid #d5dce2;
-  background:white;
-  font:14px Arial;
-  border-radius:3px;
-}
-textarea {min-height:115px}
-form button {width:100%}
+.contact h2 { font-size: 29px; }
+.contact p { color: #d0d8e2; line-height: 1.8; }
+.contact .gold-button { margin-top: 12px; }
 
 footer {
-  background:#091b2e;
-  color:#cbd4dc;
-  padding:28px 0;
-  font-size:12px;
+  background: #0b1422;
+  color: #aeb9c8;
+  padding: 22px 15px;
+  text-align: center;
+  font-size: 12px;
 }
-.footer-row {
-  display:flex;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:15px;
-}
-.footer-brand {font-weight:bold;color:white;letter-spacing:2px}
-.disclaimer {font-size:11px;margin-top:20px;color:#9da9b4}
 
-@media(max-width:900px) {
-  nav {
-    display:none;
-    position:absolute;
-    top:76px;
-    left:0;
-    right:0;
-    padding:20px 5%;
-    background:var(--navy);
-    flex-direction:column;
-    align-items:flex-start;
-  }
-  nav.open {display:flex}
-  .menu {display:block}
-  .nav-cta {display:none}
-  .cards {grid-template-columns:repeat(2,1fr)}
+/* CATEGORY POPUP */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  background: rgba(5, 12, 23, .78);
+  padding: 20px;
+  overflow-y: auto;
+  align-items: center;
+  justify-content: center;
 }
-@media(max-width:650px) {
-  section {padding:58px 0}
-  .hero {min-height:520px}
-  .hero-content {padding:65px 0}
-  .hero p {font-size:15px}
-  .cards,.about-grid,.why-grid,.contact-grid {grid-template-columns:1fr}
-  .card-image {height:195px}
-  .about-box {padding:25px}
-  .category-title {font-size:29px}
+.modal.show { display: flex; }
+.modal-box {
+  background: #fff;
+  width: 100%;
+  max-width: 760px;
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: 0 20px 65px #0005;
+  animation: appear .2s ease;
+}
+@keyframes appear {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.modal-header {
+  background: var(--navy);
+  color: white;
+  padding: 23px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--gold);
+}
+.modal-header small {
+  color: var(--gold);
+  letter-spacing: 2px;
+  font-size: 10px;
+  font-weight: bold;
+}
+.modal-header h2 { margin: 8px 0 0; font-size: 24px; }
+.close-button {
+  background: transparent;
+  border: 1px solid #647187;
+  color: white;
+  font-size: 25px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.modal-content { padding: 28px; }
+.empty-state {
+  background: #f7f7f5;
+  border: 1px dashed #d5d0c5;
+  border-radius: 6px;
+  text-align: center;
+  padding: 38px 15px;
+}
+.empty-state .empty-icon { font-size: 32px; }
+.empty-state h3 { color: var(--navy); margin: 12px 0 8px; }
+.empty-state p {
+  color: #7a8492;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 auto 20px;
+  max-width: 390px;
+}
+.inquiry-button {
+  display: inline-block;
+  background: var(--navy);
+  color: white;
+  padding: 12px 19px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+.inquiry-button:hover { background: #263c59; }
+
+@media (max-width: 760px) {
+  header { padding: 16px 5%; flex-wrap: wrap; }
+  .brand { font-size: 18px; }
+  nav { width: 100%; display: flex; gap: 18px; }
+  nav a { margin: 0; font-size: 12px; }
+  .hero { padding: 65px 18px; }
+  .section { padding: 48px 5%; }
+  .category-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .category-card { padding: 20px 14px; min-height: 170px; }
+  .section-heading h2 { font-size: 25px; }
+  .modal { padding: 12px; }
+  .modal-content { padding: 18px; }
+}
+@media (max-width: 360px) {
+  .category-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -330,306 +280,164 @@ footer {
 <body>
 
 <header>
-  <div class="container nav">
-    <a href="#home" class="brand">
-      <span class="brand-mark">SRJ</span>
-      <span>SRJ GROUP<small>REAL ESTATE</small></span>
-    </a>
-
-    <nav id="mainNav">
-      <a href="#home">Home</a>
-      <a href="#about">About Us</a>
-      <a href="#portfolio">Properties</a>
-      <a href="#industrial">Industry</a>
-      <a href="#agriculture">Agriculture</a>
-      <a href="#commercial">Commercial</a>
-      <a href="#residential">Residential</a>
-      <a href="#contact">Contact</a>
-    </nav>
-
-    <a class="btn nav-cta" href="https://wa.me/919662443399">ENQUIRE NOW</a>
-    <button class="menu" onclick="toggleMenu()" aria-label="Open menu">Menu</button>
-  </div>
+  <div class="brand">SRJ <span>GROUP</span></div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#properties">PROPERTIES</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
 </header>
 
 <main>
-
 <section class="hero" id="home">
-  <div class="container hero-content">
-    <div class="eyebrow">Premium Property Solutions • DNH</div>
-    <h1>Your Property.<br>Our Expertise.</h1>
+  <div class="eyebrow">SRJ GROUP REAL ESTATE</div>
+  <h1>Find the Right Property.<br><span>Build Your Future.</span></h1>
+  <p>
+    Explore property opportunities across DNH, Silvassa and Naroli.
+    Professional assistance for industrial, agricultural,
+    commercial and residential requirements.
+  </p>
+  <a href="#properties" class="gold-button">EXPLORE PROPERTIES</a>
+</section>
+
+<section class="section" id="properties">
+  <div class="section-heading">
+    <small>OUR PROPERTY PORTFOLIO</small>
+    <h2>Explore Property Categories</h2>
+    <p>Select a category to view available property opportunities.</p>
+  </div>
+
+  <div class="category-grid">
+
+    <button class="category-card" onclick="openModal('industrial')">
+      <span class="category-icon">🏭</span>
+      <h3>Industrial</h3>
+      <p>Industrial land, factories, warehouses and facilities.</p>
+      <span class="view-link">VIEW PROPERTIES →</span>
+    </button>
+
+    <button class="category-card" onclick="openModal('agriculture')">
+      <span class="category-icon">🌿</span>
+      <h3>Agriculture</h3>
+      <p>Agricultural land and farming opportunities.</p>
+      <span class="view-link">VIEW PROPERTIES →</span>
+    </button>
+
+    <button class="category-card" onclick="openModal('commercial')">
+      <span class="category-icon">🏢</span>
+      <h3>Commercial</h3>
+      <p>Commercial spaces and investment opportunities.</p>
+      <span class="view-link">VIEW PROPERTIES →</span>
+    </button>
+
+    <button class="category-card" onclick="openModal('residential')">
+      <span class="category-icon">🏡</span>
+      <h3>Residential</h3>
+      <p>Residential plots and property opportunities.</p>
+      <span class="view-link">VIEW PROPERTIES →</span>
+    </button>
+
+  </div>
+</section>
+
+<section class="about section" id="about">
+  <div class="about-content">
+    <small style="color:#a17b37;letter-spacing:2px;font-weight:bold;">ABOUT US</small>
+    <h2>SRJ Group Real Estate</h2>
     <p>
-      Discover industrial, agricultural, commercial and residential
-      property opportunities across DNH, Silvassa and Naroli.
+      We focus on connecting property owners and interested buyers
+      across DNH, Silvassa and Naroli. Our portfolio covers industrial,
+      agricultural, commercial and residential property opportunities.
+      Contact us to discuss your property requirements.
     </p>
-    <div class="actions">
-      <a href="#portfolio" class="btn">EXPLORE PROPERTIES</a>
-      <a href="#contact" class="btn-outline">CONTACT OUR TEAM</a>
-    </div>
-  </div>
-</section>
-
-<section id="about">
-  <div class="container about-grid">
-    <div class="section-head">
-      <div class="eyebrow">About SRJ Group</div>
-      <h2>Local Property Insight. Clear Communication.</h2>
-      <p>
-        SRJ Group Real Estate connects property owners and prospective
-        buyers across Dadra and Nagar Haveli, Silvassa and Naroli.
-        We help clients explore property opportunities across
-        multiple sectors.
-      </p>
-    </div>
-    <div class="about-box">
-      <h3>A Practical Approach to Property.</h3>
-      <p>
-        From identifying a suitable opportunity to arranging an
-        initial discussion, our focus is on understanding your
-        requirements and helping both sides move forward with clarity.
-      </p>
-    </div>
-  </div>
-</section>
-
-<section class="portfolio" id="portfolio">
-  <div class="container">
-    <div class="section-head">
-      <div class="eyebrow">Our Property Portfolio</div>
-      <h2>Explore Properties Across DNH, Silvassa & Naroli</h2>
-      <p>Select a category to explore its property section on this page.</p>
-    </div>
-
-    <div class="cards">
-
-      <article class="card">
-        <div class="card-image industrial-img"></div>
-        <div class="card-body">
-          <h3>Industrial Properties</h3>
-          <p>Factories, warehouses and industrial land.</p>
-          <a href="#industrial">VIEW INDUSTRIAL →</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-image agriculture-img"></div>
-        <div class="card-body">
-          <h3>Agricultural Land</h3>
-          <p>Agricultural land opportunities.</p>
-          <a href="#agriculture">VIEW AGRICULTURE →</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-image commercial-img"></div>
-        <div class="card-body">
-          <h3>Commercial Properties</h3>
-          <p>Shops, offices and commercial buildings.</p>
-          <a href="#commercial">VIEW COMMERCIAL →</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-image residential-img"></div>
-        <div class="card-body">
-          <h3>Residential Properties</h3>
-          <p>Residential plots and properties.</p>
-          <a href="#residential">VIEW RESIDENTIAL →</a>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- INDUSTRIAL -->
-<section class="category-section" id="industrial">
-  <div class="container">
-    <div class="eyebrow">Property Category 01</div>
-    <h2 class="category-title">Industrial Properties</h2>
-    <div class="empty-listing">
-      <p>Industrial property listings will appear here.</p>
-      <a class="btn" href="https://wa.me/919662443399?text=Hello%20SRJ%20Group%2C%20I%20am%20interested%20in%20industrial%20properties.">ENQUIRE ABOUT INDUSTRIAL</a>
-    </div>
-  </div>
-</section>
-
-<!-- AGRICULTURAL -->
-<section class="category-section" id="agriculture">
-  <div class="container">
-    <div class="eyebrow">Property Category 02</div>
-    <h2 class="category-title">Agricultural Land</h2>
-    <div class="empty-listing">
-      <p>Agricultural land listings will appear here.</p>
-      <a class="btn" href="https://wa.me/919662443399?text=Hello%20SRJ%20Group%2C%20I%20am%20interested%20in%20agricultural%20land.">ENQUIRE ABOUT LAND</a>
-    </div>
-  </div>
-</section>
-
-<!-- COMMERCIAL -->
-<section class="category-section" id="commercial">
-  <div class="container">
-    <div class="eyebrow">Property Category 03</div>
-    <h2 class="category-title">Commercial Properties</h2>
-    <div class="empty-listing">
-      <p>Commercial property listings will appear here.</p>
-      <a class="btn" href="https://wa.me/919662443399?text=Hello%20SRJ%20Group%2C%20I%20am%20interested%20in%20commercial%20properties.">ENQUIRE ABOUT COMMERCIAL</a>
-    </div>
-  </div>
-</section>
-
-<!-- RESIDENTIAL -->
-<section class="category-section" id="residential">
-  <div class="container">
-    <div class="eyebrow">Property Category 04</div>
-    <h2 class="category-title">Residential Properties</h2>
-    <div class="empty-listing">
-      <p>Residential property listings will appear here.</p>
-      <a class="btn" href="https://wa.me/919662443399?text=Hello%20SRJ%20Group%2C%20I%20am%20interested%20in%20residential%20properties.">ENQUIRE ABOUT RESIDENTIAL</a>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="section-head">
-      <div class="eyebrow">Why SRJ Group</div>
-      <h2>Focused on Your Property Requirement</h2>
-    </div>
-    <div class="why-grid">
-      <div class="why">
-        <strong>01</strong>
-        <h3>Regional Focus</h3>
-        <p>Coverage centred on DNH, Silvassa and Naroli.</p>
-      </div>
-      <div class="why">
-        <strong>02</strong>
-        <h3>Requirement First</h3>
-        <p>We understand your preferred property type, location and budget.</p>
-      </div>
-      <div class="why">
-        <strong>03</strong>
-        <h3>Direct Enquiries</h3>
-        <p>Contact us to discuss property opportunities and next steps.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="areas" id="areas">
-  <div class="container">
-    <div class="section-head">
-      <div class="eyebrow">Our Coverage</div>
-      <h2>Local Knowledge Across the Region</h2>
-      <p>Explore property opportunities across our service areas.</p>
-    </div>
-    <div class="area-list">
-      <span>Dadra & Nagar Haveli</span>
-      <span>Silvassa</span>
-      <span>Naroli</span>
-      <span>Nearby DNH Locations</span>
-    </div>
   </div>
 </section>
 
 <section class="contact" id="contact">
-  <div class="container">
-    <div class="section-head">
-      <div class="eyebrow">Get In Touch</div>
-      <h2>Tell Us What You Are Looking For.</h2>
-      <p>Share your requirement with SRJ Group Real Estate.</p>
-    </div>
-
-    <div class="contact-grid">
-      <div class="contact-card">
-        <h3>Let's Discuss Your Property Requirement.</h3>
-        <p>For property availability, owner enquiries and buyer requirements, contact us directly.</p>
-        <div class="contact-line">
-          <strong>WHATSAPP / PHONE</strong>
-          <a href="https://wa.me/919662443399">+91 96624 43399</a>
-        </div>
-        <div class="contact-line">
-          <strong>SERVICE AREA</strong>
-          DNH • Silvassa • Naroli
-        </div>
-        <div class="contact-line">
-          <strong>BUSINESS</strong>
-          SRJ Group Real Estate
-        </div>
-        <a class="btn" href="https://wa.me/919662443399">CHAT ON WHATSAPP</a>
-      </div>
-
-      <form id="enquiryForm">
-        <input id="name" placeholder="Your name" required>
-        <input id="phone" type="tel" placeholder="Your phone number" required>
-        <select id="type" required>
-          <option value="">Select property requirement</option>
-          <option>Industrial Property</option>
-          <option>Agricultural Land</option>
-          <option>Commercial Property</option>
-          <option>Residential Property</option>
-          <option>Property Owner / Listing</option>
-          <option>Other Enquiry</option>
-        </select>
-        <input id="location" placeholder="Preferred location (optional)">
-        <textarea id="message" placeholder="Tell us about your requirement"></textarea>
-        <button class="btn" type="submit">SEND ENQUIRY ON WHATSAPP</button>
-        <small>Your enquiry opens in WhatsApp for you to review and send.</small>
-      </form>
-    </div>
-  </div>
+  <h2>Looking for the Right Property?</h2>
+  <p>Share your requirement with SRJ Group Real Estate.</p>
+  <a class="gold-button"
+     href="https://wa.me/919662443399?text=Hello%20SRJ%20Group%2C%20I%20am%20interested%20in%20a%20property%20inquiry."
+     target="_blank" rel="noopener">
+     CONTACT ON WHATSAPP
+  </a>
 </section>
-
 </main>
 
 <footer>
-  <div class="container">
-    <div class="footer-row">
-      <div>
-        <div class="footer-brand">SRJ GROUP REAL ESTATE</div>
-        <div>Your Property. Our Expertise.</div>
-      </div>
-      <div>DNH • Silvassa • Naroli</div>
-      <div>WhatsApp: +91 96624 43399</div>
-    </div>
-    <div class="disclaimer">
-      Property information, availability, title, zoning, measurements,
-      permissions and legal details must be independently verified.
-    </div>
-    <p>© <span id="year"></span> SRJ Group Real Estate. All rights reserved.</p>
-  </div>
+  © 2026 SRJ Group Real Estate. All Rights Reserved.
+  <br><br>
+  DNH | Silvassa | Naroli
 </footer>
 
+<!-- POPUP WINDOWS -->
+
+<div class="modal" id="propertyModal" onclick="outsideClose(event)">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div>
+        <small>SRJ GROUP REAL ESTATE</small>
+        <h2 id="modalTitle">Properties</h2>
+      </div>
+      <button class="close-button" onclick="closeModal()" aria-label="Close popup">×</button>
+    </div>
+
+    <div class="modal-content">
+      <div class="empty-state">
+        <div class="empty-icon">⌂</div>
+        <h3>Property Listings Coming Soon</h3>
+        <p>
+          We are updating this category with property details.
+          Contact our team to discuss your requirements.
+        </p>
+        <a class="inquiry-button" id="modalWhatsApp"
+           href="https://wa.me/919662443399?text=Hello%20SRJ%20Group%2C%20I%20am%20interested%20in%20a%20property."
+           target="_blank" rel="noopener">
+          ENQUIRE ON WHATSAPP
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
 <script>
-function toggleMenu() {
-  document.getElementById('mainNav').classList.toggle('open');
+const categories = {
+  industrial: "Industrial Properties",
+  agriculture: "Agricultural Properties",
+  commercial: "Commercial Properties",
+  residential: "Residential Properties"
+};
+
+function openModal(category) {
+  const title = categories[category];
+  if (!title) return;
+
+  document.getElementById("modalTitle").textContent = title;
+
+  const message = "Hello SRJ Group, I am interested in " + title +
+    " in DNH, Silvassa or Naroli. Please share available details.";
+
+  document.getElementById("modalWhatsApp").href =
+    "https://wa.me/919662443399?text=" + encodeURIComponent(message);
+
+  document.getElementById("propertyModal").classList.add("show");
+  document.body.style.overflow = "hidden";
 }
 
-document.querySelectorAll('#mainNav a').forEach(function(link) {
-  link.addEventListener('click', function() {
-    document.getElementById('mainNav').classList.remove('open');
-  });
-});
+function closeModal() {
+  document.getElementById("propertyModal").classList.remove("show");
+  document.body.style.overflow = "";
+}
 
-document.getElementById('year').textContent = new Date().getFullYear();
+function outsideClose(event) {
+  if (event.target.id === "propertyModal") {
+    closeModal();
+  }
+}
 
-document.getElementById('enquiryForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-
-  const value = id => document.getElementById(id).value.trim();
-
-  const message =
-    'Hello SRJ Group Real Estate,\n\n' +
-    'Name: ' + value('name') + '\n' +
-    'Phone: ' + value('phone') + '\n' +
-    'Requirement: ' + value('type') + '\n' +
-    'Location: ' + (value('location') || 'Not specified') + '\n' +
-    'Details: ' + (value('message') || 'Please contact me.');
-
-  const url = 'https://wa.me/919662443399?text=' +
-    encodeURIComponent(message);
-
-  window.open(url, '_blank');
+document.addEventListener("keydown", function(event) {
+  if (event.key === "Escape") closeModal();
 });
 </script>
 
