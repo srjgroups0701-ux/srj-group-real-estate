@@ -4,275 +4,393 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101c30">
+
 <title>SRJ Group Real Estate | DNH, Silvassa & Naroli</title>
 <meta name="description" content="Explore industrial, agricultural, commercial and residential properties across DNH, Silvassa and Naroli with SRJ Group Real Estate.">
 
 <style>
 :root {
-  --navy: #101c30;
-  --navy2: #192b45;
-  --gold: #c9a45c;
-  --light: #f5f4f0;
-  --white: #ffffff;
-  --muted: #aab5c3;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--light);
-  color: #172337;
-}
-header {
-  background: var(--navy);
-  color: white;
-  padding: 18px 6%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-  border-bottom: 2px solid var(--gold);
-}
-.brand {
-  font-size: 21px;
-  font-weight: 800;
-  letter-spacing: 1px;
-}
-.brand span { color: var(--gold); }
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 22px;
-  font-size: 13px;
-}
-nav a:hover { color: var(--gold); }
-
-.hero {
-  background: linear-gradient(120deg, #101c30, #263c59);
-  color: white;
-  text-align: center;
-  padding: 85px 20px 80px;
-}
-.hero .eyebrow {
-  color: var(--gold);
-  font-size: 12px;
-  letter-spacing: 3px;
-  font-weight: bold;
-}
-.hero h1 {
-  font-size: clamp(32px, 6vw, 54px);
-  margin: 20px auto 15px;
-  max-width: 850px;
-  line-height: 1.15;
-}
-.hero h1 span { color: var(--gold); }
-.hero p {
-  color: #d4dce6;
-  font-size: 16px;
-  line-height: 1.8;
-  max-width: 650px;
-  margin: 0 auto 28px;
-}
-.gold-button {
-  display: inline-block;
-  padding: 14px 25px;
-  background: var(--gold);
-  color: #101c30;
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 4px;
-  font-size: 14px;
-}
-.gold-button:hover { background: #dfbd7c; }
-
-.section {
-  padding: 65px 6%;
-  max-width: 1200px;
-  margin: auto;
-}
-.section-heading { text-align: center; margin-bottom: 35px; }
-.section-heading small {
-  color: #a17b37;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-.section-heading h2 {
-  font-size: 30px;
-  color: var(--navy);
-  margin: 12px 0;
-}
-.section-heading p { color: #687386; }
-
-.category-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
-}
-.category-card {
-  border: 1px solid #e3dfd5;
-  background: white;
-  padding: 27px 17px;
-  min-height: 180px;
-  text-align: left;
-  border-radius: 7px;
-  cursor: pointer;
-  transition: .2s ease;
-  color: var(--navy);
-}
-.category-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--gold);
-  box-shadow: 0 12px 28px #15243b18;
-}
-.category-icon {
-  display: block;
-  font-size: 27px;
-  margin-bottom: 20px;
-}
-.category-card h3 { margin: 0 0 10px; font-size: 18px; }
-.category-card p {
-  color: #788293;
-  font-size: 13px;
-  line-height: 1.6;
-  margin: 0;
-}
-.view-link {
-  display: block;
-  color: #a17b37;
-  font-weight: bold;
-  font-size: 12px;
-  margin-top: 18px;
-  letter-spacing: .5px;
+--navy:#101c30;
+--navy2:#192b45;
+--gold:#c9a45c;
+--light:#f5f4f0;
+--white:#fff;
 }
 
-.about {
-  background: white;
-  border-top: 1px solid #e9e5dc;
-  border-bottom: 1px solid #e9e5dc;
-}
-.about-content {
-  max-width: 850px;
-  margin: auto;
-  text-align: center;
-}
-.about h2 { color: var(--navy); font-size: 29px; }
-.about p { color: #657184; line-height: 1.9; }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
 
-.contact {
-  background: var(--navy);
-  color: white;
-  text-align: center;
-  padding: 55px 20px;
-}
-.contact h2 { font-size: 29px; }
-.contact p { color: #d0d8e2; line-height: 1.8; }
-.contact .gold-button { margin-top: 12px; }
-
-footer {
-  background: #0b1422;
-  color: #aeb9c8;
-  padding: 22px 15px;
-  text-align: center;
-  font-size: 12px;
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:var(--light);
+color:#172337;
 }
 
-/* CATEGORY POPUP */
-.modal {
-  display: none;
-  position: fixed;
-  z-index: 1000;
-  inset: 0;
-  background: rgba(5, 12, 23, .78);
-  padding: 20px;
-  overflow-y: auto;
-  align-items: center;
-  justify-content: center;
+header{
+background:var(--navy);
+color:white;
+padding:18px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:15px;
+border-bottom:2px solid var(--gold);
 }
-.modal.show { display: flex; }
-.modal-box {
-  background: #fff;
-  width: 100%;
-  max-width: 760px;
-  border-radius: 9px;
-  overflow: hidden;
-  box-shadow: 0 20px 65px #0005;
-  animation: appear .2s ease;
-}
-@keyframes appear {
-  from { opacity: 0; transform: translateY(12px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.modal-header {
-  background: var(--navy);
-  color: white;
-  padding: 23px 25px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 2px solid var(--gold);
-}
-.modal-header small {
-  color: var(--gold);
-  letter-spacing: 2px;
-  font-size: 10px;
-  font-weight: bold;
-}
-.modal-header h2 { margin: 8px 0 0; font-size: 24px; }
-.close-button {
-  background: transparent;
-  border: 1px solid #647187;
-  color: white;
-  font-size: 25px;
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  cursor: pointer;
-}
-.modal-content { padding: 28px; }
-.empty-state {
-  background: #f7f7f5;
-  border: 1px dashed #d5d0c5;
-  border-radius: 6px;
-  text-align: center;
-  padding: 38px 15px;
-}
-.empty-state .empty-icon { font-size: 32px; }
-.empty-state h3 { color: var(--navy); margin: 12px 0 8px; }
-.empty-state p {
-  color: #7a8492;
-  font-size: 13px;
-  line-height: 1.7;
-  margin: 0 auto 20px;
-  max-width: 390px;
-}
-.inquiry-button {
-  display: inline-block;
-  background: var(--navy);
-  color: white;
-  padding: 12px 19px;
-  border-radius: 4px;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: bold;
-}
-.inquiry-button:hover { background: #263c59; }
 
-@media (max-width: 760px) {
-  header { padding: 16px 5%; flex-wrap: wrap; }
-  .brand { font-size: 18px; }
-  nav { width: 100%; display: flex; gap: 18px; }
-  nav a { margin: 0; font-size: 12px; }
-  .hero { padding: 65px 18px; }
-  .section { padding: 48px 5%; }
-  .category-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-  .category-card { padding: 20px 14px; min-height: 170px; }
-  .section-heading h2 { font-size: 25px; }
-  .modal { padding: 12px; }
-  .modal-content { padding: 18px; }
+.brand{
+font-size:21px;
+font-weight:800;
+letter-spacing:1px;
 }
-@media (max-width: 360px) {
-  .category-grid { grid-template-columns: 1fr; }
+
+.brand span{color:var(--gold)}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:22px;
+font-size:13px;
+}
+
+nav a:hover{color:var(--gold)}
+
+.hero{
+background:linear-gradient(120deg,#101c30,#263c59);
+color:white;
+text-align:center;
+padding:85px 20px 80px;
+}
+
+.hero .eyebrow{
+color:var(--gold);
+font-size:12px;
+letter-spacing:3px;
+font-weight:bold;
+}
+
+.hero h1{
+font-size:clamp(32px,6vw,54px);
+margin:20px auto 15px;
+max-width:850px;
+line-height:1.15;
+}
+
+.hero h1 span{color:var(--gold)}
+
+.hero p{
+color:#d4dce6;
+font-size:16px;
+line-height:1.8;
+max-width:650px;
+margin:0 auto 28px;
+}
+
+.gold-button{
+display:inline-block;
+padding:14px 25px;
+background:var(--gold);
+color:#101c30;
+text-decoration:none;
+font-weight:bold;
+border-radius:4px;
+font-size:14px;
+}
+
+.section{
+padding:65px 6%;
+max-width:1200px;
+margin:auto;
+}
+
+.section-heading{
+text-align:center;
+margin-bottom:35px;
+}
+
+.section-heading small{
+color:#a17b37;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.section-heading h2{
+font-size:30px;
+color:var(--navy);
+margin:12px 0;
+}
+
+.section-heading p{color:#687386}
+
+.category-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px;
+}
+
+.category-card{
+border:1px solid #e3dfd5;
+background:white;
+padding:27px 17px;
+min-height:180px;
+text-align:left;
+border-radius:7px;
+cursor:pointer;
+transition:.2s;
+color:var(--navy);
+}
+
+.category-card:hover{
+transform:translateY(-5px);
+border-color:var(--gold);
+box-shadow:0 12px 28px #15243b18;
+}
+
+.category-icon{
+display:block;
+font-size:27px;
+margin-bottom:20px;
+}
+
+.category-card h3{margin:0 0 10px;font-size:18px}
+
+.category-card p{
+color:#788293;
+font-size:13px;
+line-height:1.6;
+margin:0;
+}
+
+.view-link{
+display:block;
+color:#a17b37;
+font-weight:bold;
+font-size:12px;
+margin-top:18px;
+}
+
+.about{
+background:white;
+border-top:1px solid #e9e5dc;
+border-bottom:1px solid #e9e5dc;
+}
+
+.about-content{
+max-width:850px;
+margin:auto;
+text-align:center;
+}
+
+.about h2{color:var(--navy);font-size:29px}
+.about p{color:#657184;line-height:1.9}
+
+.contact{
+background:var(--navy);
+color:white;
+text-align:center;
+padding:55px 20px;
+}
+
+.contact h2{font-size:29px}
+.contact p{color:#d0d8e2;line-height:1.8}
+.contact .gold-button{margin-top:12px}
+
+footer{
+background:#0b1422;
+color:#aeb9c8;
+padding:22px 15px;
+text-align:center;
+font-size:12px;
+}
+
+/* PROPERTY POPUP */
+
+.modal{
+display:none;
+position:fixed;
+z-index:1000;
+inset:0;
+background:rgba(5,12,23,.78);
+padding:20px;
+overflow-y:auto;
+align-items:center;
+justify-content:center;
+}
+
+.modal.show{display:flex}
+
+.modal-box{
+background:white;
+width:100%;
+max-width:850px;
+max-height:90vh;
+border-radius:9px;
+overflow:hidden;
+box-shadow:0 20px 65px #0005;
+display:flex;
+flex-direction:column;
+}
+
+.modal-header{
+background:var(--navy);
+color:white;
+padding:23px 25px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:2px solid var(--gold);
+flex-shrink:0;
+}
+
+.modal-header small{
+color:var(--gold);
+letter-spacing:2px;
+font-size:10px;
+font-weight:bold;
+}
+
+.modal-header h2{margin:8px 0 0;font-size:24px}
+
+.close-button{
+background:transparent;
+border:1px solid #647187;
+color:white;
+font-size:25px;
+width:38px;
+height:38px;
+border-radius:50%;
+cursor:pointer;
+}
+
+.modal-content{
+padding:22px;
+overflow-y:auto;
+}
+
+.property-grid{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:17px;
+}
+
+.property-card{
+border:1px solid #e4e0d7;
+border-radius:8px;
+overflow:hidden;
+background:white;
+}
+
+.property-image{
+width:100%;
+height:190px;
+object-fit:cover;
+display:block;
+}
+
+.illustration{
+height:190px;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+background:linear-gradient(135deg,#192b45,#536b80);
+color:white;
+}
+
+.illustration span{font-size:52px}
+.illustration small{
+color:#f2d99f;
+margin-top:10px;
+letter-spacing:2px;
+}
+
+.property-info{padding:17px}
+
+.property-info h3{
+color:var(--navy);
+font-size:19px;
+margin:0 0 13px;
+}
+
+.property-info p{
+font-size:13px;
+color:#647184;
+line-height:1.6;
+margin:7px 0;
+overflow-wrap:anywhere;
+}
+
+.price{
+color:#9b702b!important;
+font-size:17px!important;
+font-weight:bold;
+}
+
+.property-status{
+display:inline-block;
+padding:6px 10px;
+border-radius:4px;
+background:#e7f4e9;
+color:#216b38;
+font-size:11px;
+font-weight:bold;
+margin-top:8px;
+}
+
+.property-status.sold{
+background:#fce8e8;
+color:#bb2929;
+}
+
+.inquiry-button{
+display:block;
+text-align:center;
+background:var(--navy);
+color:white;
+padding:12px;
+border-radius:4px;
+text-decoration:none;
+font-size:12px;
+font-weight:bold;
+margin-top:14px;
+}
+
+.empty-state{
+background:#f7f7f5;
+border:1px dashed #d5d0c5;
+border-radius:6px;
+text-align:center;
+padding:38px 15px;
+grid-column:1/-1;
+}
+
+.empty-state h3{color:var(--navy)}
+.empty-state p{
+color:#7a8492;
+font-size:13px;
+line-height:1.7;
+}
+
+.loading{text-align:center;padding:35px;color:#687386}
+
+@media(max-width:760px){
+header{padding:16px 5%;flex-wrap:wrap}
+.brand{font-size:18px}
+nav{width:100%;display:flex;gap:18px}
+nav a{margin:0;font-size:12px}
+.hero{padding:65px 18px}
+.section{padding:48px 5%}
+.category-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+.category-card{padding:20px 14px;min-height:170px}
+.section-heading h2{font-size:25px}
+.modal{padding:10px}
+.modal-content{padding:13px}
+.property-grid{grid-template-columns:1fr}
+.property-image,.illustration{height:200px}
+}
+
+@media(max-width:360px){
+.category-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -280,165 +398,347 @@ footer {
 <body>
 
 <header>
-  <div class="brand">SRJ <span>GROUP</span></div>
-  <nav>
-    <a href="#home">HOME</a>
-    <a href="#properties">PROPERTIES</a>
-    <a href="#about">ABOUT</a>
-    <a href="#contact">CONTACT</a>
-  </nav>
+<div class="brand">SRJ <span>GROUP</span></div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#properties">PROPERTIES</a>
+<a href="#about">ABOUT</a>
+<a href="#contact">CONTACT</a>
+</nav>
 </header>
 
 <main>
+
 <section class="hero" id="home">
-  <div class="eyebrow">SRJ GROUP REAL ESTATE</div>
-  <h1>Find the Right Property.<br><span>Build Your Future.</span></h1>
-  <p>
-    Explore property opportunities across DNH, Silvassa and Naroli.
-    Professional assistance for industrial, agricultural,
-    commercial and residential requirements.
-  </p>
-  <a href="#properties" class="gold-button">EXPLORE PROPERTIES</a>
+<div class="eyebrow">SRJ GROUP REAL ESTATE</div>
+<h1>Find the Right Property.<br><span>Build Your Future.</span></h1>
+<p>
+Explore property opportunities across DNH, Silvassa and Naroli.
+Professional assistance for industrial, agricultural,
+commercial and residential requirements.
+</p>
+<a href="#properties" class="gold-button">EXPLORE PROPERTIES</a>
 </section>
 
 <section class="section" id="properties">
-  <div class="section-heading">
-    <small>OUR PROPERTY PORTFOLIO</small>
-    <h2>Explore Property Categories</h2>
-    <p>Select a category to view available property opportunities.</p>
-  </div>
 
-  <div class="category-grid">
+<div class="section-heading">
+<small>OUR PROPERTY PORTFOLIO</small>
+<h2>Explore Property Categories</h2>
+<p>Select a category to view available property opportunities.</p>
+</div>
 
-    <button class="category-card" onclick="openModal('industrial')">
-      <span class="category-icon">🏭</span>
-      <h3>Industrial</h3>
-      <p>Industrial land, factories, warehouses and facilities.</p>
-      <span class="view-link">VIEW PROPERTIES →</span>
-    </button>
+<div class="category-grid">
 
-    <button class="category-card" onclick="openModal('agriculture')">
-      <span class="category-icon">🌿</span>
-      <h3>Agriculture</h3>
-      <p>Agricultural land and farming opportunities.</p>
-      <span class="view-link">VIEW PROPERTIES →</span>
-    </button>
+<button class="category-card" onclick="openModal('industrial')">
+<span class="category-icon">🏭</span>
+<h3>Industrial</h3>
+<p>Industrial land, factories, warehouses and facilities.</p>
+<span class="view-link">VIEW PROPERTIES →</span>
+</button>
 
-    <button class="category-card" onclick="openModal('commercial')">
-      <span class="category-icon">🏢</span>
-      <h3>Commercial</h3>
-      <p>Commercial spaces and investment opportunities.</p>
-      <span class="view-link">VIEW PROPERTIES →</span>
-    </button>
+<button class="category-card" onclick="openModal('agriculture')">
+<span class="category-icon">🌿</span>
+<h3>Agriculture</h3>
+<p>Agricultural land and farming opportunities.</p>
+<span class="view-link">VIEW PROPERTIES →</span>
+</button>
 
-    <button class="category-card" onclick="openModal('residential')">
-      <span class="category-icon">🏡</span>
-      <h3>Residential</h3>
-      <p>Residential plots and property opportunities.</p>
-      <span class="view-link">VIEW PROPERTIES →</span>
-    </button>
+<button class="category-card" onclick="openModal('commercial')">
+<span class="category-icon">🏢</span>
+<h3>Commercial</h3>
+<p>Commercial spaces and investment opportunities.</p>
+<span class="view-link">VIEW PROPERTIES →</span>
+</button>
 
-  </div>
+<button class="category-card" onclick="openModal('residential')">
+<span class="category-icon">🏡</span>
+<h3>Residential</h3>
+<p>Residential plots and property opportunities.</p>
+<span class="view-link">VIEW PROPERTIES →</span>
+</button>
+
+</div>
 </section>
 
 <section class="about section" id="about">
-  <div class="about-content">
-    <small style="color:#a17b37;letter-spacing:2px;font-weight:bold;">ABOUT US</small>
-    <h2>SRJ Group Real Estate</h2>
-    <p>
-      We focus on connecting property owners and interested buyers
-      across DNH, Silvassa and Naroli. Our portfolio covers industrial,
-      agricultural, commercial and residential property opportunities.
-      Contact us to discuss your property requirements.
-    </p>
-  </div>
+<div class="about-content">
+<small style="color:#a17b37;letter-spacing:2px;font-weight:bold">ABOUT US</small>
+<h2>SRJ Group Real Estate</h2>
+<p>
+We focus on connecting property owners and interested buyers
+across DNH, Silvassa and Naroli. Our portfolio covers industrial,
+agricultural, commercial and residential property opportunities.
+Contact us to discuss your property requirements.
+</p>
+</div>
 </section>
 
 <section class="contact" id="contact">
-  <h2>Looking for the Right Property?</h2>
-  <p>Share your requirement with SRJ Group Real Estate.</p>
-  <a class="gold-button"
-     href="https://wa.me/919662443399?text=Hello%20SRJ%20Group%2C%20I%20am%20interested%20in%20a%20property%20inquiry."
-     target="_blank" rel="noopener">
-     CONTACT ON WHATSAPP
-  </a>
+<h2>Looking for the Right Property?</h2>
+<p>Share your requirement with SRJ Group Real Estate.</p>
+<a class="gold-button"
+href="https://wa.me/919662443399?text=Hello%20SRJ%20Group%2C%20I%20am%20interested%20in%20a%20property%20inquiry."
+target="_blank" rel="noopener">
+CONTACT ON WHATSAPP
+</a>
 </section>
+
 </main>
 
 <footer>
-  © 2026 SRJ Group Real Estate. All Rights Reserved.
-  <br><br>
-  DNH | Silvassa | Naroli
+© 2026 SRJ Group Real Estate. All Rights Reserved.
+<br><br>
+DNH | Silvassa | Naroli
 </footer>
 
-<!-- POPUP WINDOWS -->
+<!-- PROPERTY MODAL -->
 
 <div class="modal" id="propertyModal" onclick="outsideClose(event)">
-  <div class="modal-box">
-    <div class="modal-header">
-      <div>
-        <small>SRJ GROUP REAL ESTATE</small>
-        <h2 id="modalTitle">Properties</h2>
-      </div>
-      <button class="close-button" onclick="closeModal()" aria-label="Close popup">×</button>
-    </div>
+<div class="modal-box">
 
-    <div class="modal-content">
-      <div class="empty-state">
-        <div class="empty-icon">⌂</div>
-        <h3>Property Listings Coming Soon</h3>
-        <p>
-          We are updating this category with property details.
-          Contact our team to discuss your requirements.
-        </p>
-        <a class="inquiry-button" id="modalWhatsApp"
-           href="https://wa.me/919662443399?text=Hello%20SRJ%20Group%2C%20I%20am%20interested%20in%20a%20property."
-           target="_blank" rel="noopener">
-          ENQUIRE ON WHATSAPP
-        </a>
-      </div>
-    </div>
-  </div>
+<div class="modal-header">
+<div>
+<small>SRJ GROUP REAL ESTATE</small>
+<h2 id="modalTitle">Properties</h2>
+</div>
+<button class="close-button" onclick="closeModal()" aria-label="Close">×</button>
 </div>
 
+<div class="modal-content">
+<div id="propertyResults" class="property-grid">
+<div class="loading">Loading properties...</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- FIREBASE -->
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
 <script>
-const categories = {
-  industrial: "Industrial Properties",
-  agriculture: "Agricultural Properties",
-  commercial: "Commercial Properties",
-  residential: "Residential Properties"
+
+// FIREBASE CONFIGURATION
+
+const firebaseConfig = {
+apiKey: "AIzaSyB_c77q30oFK0WL6BA6S3BOdXl9K2yPmao",
+authDomain: "srj-group-real-estate.firebaseapp.com",
+projectId: "srj-group-real-estate",
+storageBucket: "srj-group-real-estate.firebasestorage.app",
+messagingSenderId: "896881982747",
+appId: "1:896881982747:web:b4dc7a74745b849e6aa7be",
+measurementId: "G-WYTTNWR22N"
 };
 
-function openModal(category) {
-  const title = categories[category];
-  if (!title) return;
+firebase.initializeApp(firebaseConfig);
 
-  document.getElementById("modalTitle").textContent = title;
+const db = firebase.firestore();
 
-  const message = "Hello SRJ Group, I am interested in " + title +
-    " in DNH, Silvassa or Naroli. Please share available details.";
+const categories = {
+industrial:{
+title:"Industrial Properties",
+icon:"🏭",
+type:["industrial"]
+},
+agriculture:{
+title:"Agricultural Properties",
+icon:"🌿",
+type:["agricultural","agriculture"]
+},
+commercial:{
+title:"Commercial Properties",
+icon:"🏢",
+type:["commercial"]
+},
+residential:{
+title:"Residential Properties",
+icon:"🏡",
+type:["residential"]
+}
+};
 
-  document.getElementById("modalWhatsApp").href =
-    "https://wa.me/919662443399?text=" + encodeURIComponent(message);
+let allProperties = [];
+let currentCategory = "";
 
-  document.getElementById("propertyModal").classList.add("show");
-  document.body.style.overflow = "hidden";
+// SAFE HTML
+
+function escapeHTML(value){
+return String(value || "").replace(/[&<>"']/g,c=>({
+"&":"&amp;",
+"<":"&lt;",
+">":"&gt;",
+'"':"&quot;",
+"'":"&#39;"
+})[c]);
 }
 
-function closeModal() {
-  document.getElementById("propertyModal").classList.remove("show");
-  document.body.style.overflow = "";
+// IMAGE URL CHECK
+
+function safeImageURL(value){
+try{
+const url = new URL(value);
+if(url.protocol === "https:" || url.protocol === "http:"){
+return url.href;
+}
+}catch(e){}
+return "";
 }
 
-function outsideClose(event) {
-  if (event.target.id === "propertyModal") {
-    closeModal();
-  }
+// LOAD FIRESTORE PROPERTIES
+
+db.collection("properties").onSnapshot(snapshot=>{
+
+allProperties = snapshot.docs.map(doc=>({
+id:doc.id,
+...doc.data()
+}));
+
+if(currentCategory){
+renderProperties(currentCategory);
 }
 
-document.addEventListener("keydown", function(event) {
-  if (event.key === "Escape") closeModal();
+},error=>{
+
+document.getElementById("propertyResults").innerHTML =
+'<div class="empty-state"><h3>Unable to load properties</h3><p>Please try again later.</p></div>';
+
+console.error("Firestore error:",error);
+
 });
+
+// OPEN CATEGORY
+
+function openModal(category){
+
+if(!categories[category])return;
+
+currentCategory = category;
+
+document.getElementById("modalTitle").textContent =
+categories[category].title;
+
+document.getElementById("propertyModal").classList.add("show");
+
+document.body.style.overflow="hidden";
+
+renderProperties(category);
+
+}
+
+// DISPLAY PROPERTIES
+
+function renderProperties(category){
+
+const config = categories[category];
+const container = document.getElementById("propertyResults");
+
+if(!config)return;
+
+const matching = allProperties.filter(p=>{
+
+const type = String(p.type || "").toLowerCase().trim();
+
+return config.type.includes(type);
+
+});
+
+if(matching.length===0){
+
+container.innerHTML = `
+<div class="empty-state">
+<div style="font-size:35px">${config.icon}</div>
+<h3>No ${escapeHTML(config.title)} Available Right Now</h3>
+<p>We are updating this category with property opportunities. Contact SRJ Group to discuss your requirements.</p>
+<a class="inquiry-button" href="https://wa.me/919662443399?text=${encodeURIComponent("Hello SRJ Group, I am interested in "+config.title+". Please share available details.")}" target="_blank" rel="noopener">
+ENQUIRE ON WHATSAPP
+</a>
+</div>`;
+
+return;
+}
+
+container.innerHTML = matching.map(p=>{
+
+const photo = safeImageURL(p.photo);
+
+const imageHTML = photo
+? `<img class="property-image" src="${escapeHTML(photo)}" alt="Property photo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+<div class="illustration" style="display:none"><span>${config.icon}</span><small>ILLUSTRATIVE IMAGE</small></div>`
+: `<div class="illustration"><span>${config.icon}</span><small>ILLUSTRATIVE IMAGE</small></div>`;
+
+const status = String(p.status || "Available");
+
+const message = "Hello SRJ Group, I am interested in: " +
+(p.title || "Property") + ". Location: " +
+(p.location || "") + ". Please share more details.";
+
+return `
+<article class="property-card">
+
+${imageHTML}
+
+<div class="property-info">
+
+<h3>${escapeHTML(p.title)}</h3>
+
+<p><b>Location:</b> ${escapeHTML(p.location)}</p>
+
+<p><b>Property Type:</b> ${escapeHTML(p.type)}</p>
+
+<p><b>Area:</b> ${escapeHTML(p.area)}</p>
+
+<p class="price">${escapeHTML(p.price)}</p>
+
+<p>${escapeHTML(p.description)}</p>
+
+<span class="property-status ${status.toLowerCase()==="sold"?"sold":""}">
+${escapeHTML(status)}
+</span>
+
+<a class="inquiry-button"
+href="https://wa.me/919662443399?text=${encodeURIComponent(message)}"
+target="_blank" rel="noopener">
+ENQUIRE ABOUT THIS PROPERTY
+</a>
+
+</div>
+</article>`;
+
+}).join("");
+
+}
+
+// CLOSE MODAL
+
+function closeModal(){
+
+document.getElementById("propertyModal").classList.remove("show");
+
+document.body.style.overflow="";
+
+currentCategory="";
+
+}
+
+function outsideClose(event){
+
+if(event.target.id==="propertyModal"){
+closeModal();
+}
+
+}
+
+document.addEventListener("keydown",event=>{
+
+if(event.key==="Escape"){
+closeModal();
+}
+
+});
+
 </script>
 
 </body>
